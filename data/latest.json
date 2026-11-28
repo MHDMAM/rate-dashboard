@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T14:21:13.971Z",
+  "updatedAt": "2026-11-28T21:47:40.381Z",
   "metals": {
     "goldApi": {
       "source": "gold-api.com",
@@ -8,7 +8,7 @@
       "gold": 3650,
       "silver": 43.23,
       "platinum": 1316.199951,
-      "updatedAt": "2026-11-28T14:20:26Z"
+      "updatedAt": "2026-11-28T21:46:56Z"
     },
     "goldPriceOrg": null
   },
@@ -829,13 +829,13 @@
     "rates": [
       {
         "code": "USD",
-        "buy": 153,
-        "sell": 153.5
+        "buy": 154.25,
+        "sell": 154.75
       },
       {
         "code": "EUR",
-        "buy": 166,
-        "sell": 40
+        "buy": 167,
+        "sell": 80
       },
       {
         "code": "TRY",
@@ -845,17 +845,27 @@
       {
         "code": "SAR",
         "buy": 40,
-        "sell": 36
+        "sell": 69
       },
       {
         "code": "AED",
-        "buy": 41.24,
-        "sell": 41.79
+        "buy": 41.57,
+        "sell": 42.13
       }
     ],
-    "updatedAt": "2026-11-28T05:22:29.725Z"
+    "updatedAt": "2026-11-28T21:47:30.601Z"
   },
-  "spTodayGold": null,
+  "spTodayGold": {
+    "source": "SP-Today (gold)",
+    "sourceUrl": "https://sp-today.com/en/gold",
+    "items": [
+      {
+        "label": "21K",
+        "price": 16000
+      }
+    ],
+    "updatedAt": "2026-11-28T21:47:30.476Z"
+  },
   "astonAndSons": {
     "source": "Aston & Sons",
     "sourceUrl": "https://www.astonandsons.com.my/product-category/gold-bars/",
@@ -1029,7 +1039,7 @@
         "url": "https://www.astonandsons.com.my/product/samoa-lucky-coin-maneki-neko-1-2-oz-silver-coloured-proof-coin/"
       }
     ],
-    "updatedAt": "2026-11-28T14:20:57.358Z"
+    "updatedAt": "2026-11-28T21:47:25.647Z"
   },
   "featuredProducts": {
     "source": "Aston & Sons (featured)",
@@ -1288,7 +1298,7 @@
         "metal": "gold"
       }
     ],
-    "updatedAt": "2026-11-28T14:21:13.971Z"
+    "updatedAt": "2026-11-28T21:47:40.381Z"
   },
   "derived": {
     "usdMyrMid": 4.1213,
@@ -1331,13 +1341,11 @@
     },
     {
       "name": "SP-Today",
-      "ok": false,
-      "error": "no rates parsed - page structure may have changed"
+      "ok": true
     },
     {
       "name": "SP-Today Gold",
-      "ok": false,
-      "error": "no local gold prices parsed - page structure may have changed"
+      "ok": true
     },
     {
       "name": "Aston & Sons",
