@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-04T08:22:07.494Z",
+  "updatedAt": "2026-12-04T17:09:07.698Z",
   "metals": {
     "goldApi": {
       "source": "gold-api.com",
       "sourceUrl": "https://gold-api.com/",
       "unit": "USD/oz",
-      "gold": 3643.429932,
-      "silver": 43.356499,
-      "platinum": 1325.439941,
-      "updatedAt": "2026-12-04T08:21:44Z"
+      "gold": 3765.610107,
+      "silver": 46.2295,
+      "platinum": 1371.869995,
+      "updatedAt": "2026-12-04T17:08:45Z"
     },
     "goldPriceOrg": null
   },
@@ -192,37 +192,37 @@
       "sourceUrl": "https://www.frankfurter.app/",
       "base": "EUR",
       "rates": {
-        "AUD": 1.6363,
-        "BRL": 6.0878,
-        "CAD": 1.5439,
-        "CHF": 0.9187,
-        "CNY": 7.2094,
-        "CZK": 24.331,
-        "DKK": 7.4733,
-        "GBP": 0.834,
-        "HKD": 8.4807,
-        "HUF": 369.48,
-        "IDR": 19926.61,
-        "ILS": 3.537,
-        "INR": 100.6625,
+        "AUD": 1.6444,
+        "BRL": 6.1604,
+        "CAD": 1.5412,
+        "CHF": 0.9223,
+        "CNY": 7.2049,
+        "CZK": 24.398,
+        "DKK": 7.4731,
+        "GBP": 0.83413,
+        "HKD": 8.4613,
+        "HUF": 369.65,
+        "IDR": 19880.54,
+        "ILS": 3.5488,
+        "INR": 100.427,
         "ISK": 137,
-        "JPY": 173.61,
-        "KRW": 1430.79,
-        "MXN": 21.2791,
-        "MYR": 4.5132,
-        "NOK": 10.677,
-        "NZD": 2.0041,
-        "PHP": 69.396,
-        "PLN": 4.4325,
-        "RON": 5.342,
-        "SEK": 11.2225,
-        "SGD": 1.4007,
-        "THB": 36.612,
-        "TRY": 55.0911,
-        "USD": 1.0827,
-        "ZAR": 18.7806
+        "JPY": 173.95,
+        "KRW": 1425.57,
+        "MXN": 21.3902,
+        "MYR": 4.5235,
+        "NOK": 10.7485,
+        "NZD": 2.0117,
+        "PHP": 69.213,
+        "PLN": 4.449,
+        "RON": 5.3496,
+        "SEK": 11.236,
+        "SGD": 1.4002,
+        "THB": 36.783,
+        "TRY": 55.082,
+        "USD": 1.0801,
+        "ZAR": 18.889
       },
-      "updatedAt": "2026-12-03"
+      "updatedAt": "2026-12-04"
     }
   },
   "myCashRates": {
@@ -829,16 +829,26 @@
     "rates": [
       {
         "code": "USD",
-        "buy": 24,
-        "sell": 18
+        "buy": 153.5,
+        "sell": 154.5
       },
       {
         "code": "TRY",
         "buy": 50,
         "sell": 6743
+      },
+      {
+        "code": "SAR",
+        "buy": 40,
+        "sell": 50
+      },
+      {
+        "code": "AED",
+        "buy": 41.37,
+        "sell": 42.06
       }
     ],
-    "updatedAt": "2026-12-04T08:21:55.393Z"
+    "updatedAt": "2026-12-04T17:09:07.698Z"
   },
   "spTodayGold": {
     "source": "SP-Today (gold)",
@@ -1024,7 +1034,7 @@
         "url": "https://www.astonandsons.com.my/product/samoa-lucky-coin-maneki-neko-1-2-oz-silver-coloured-proof-coin/"
       }
     ],
-    "updatedAt": "2026-12-04T08:21:52.372Z"
+    "updatedAt": "2026-12-04T17:09:04.038Z"
   },
   "featuredProducts": {
     "source": "Aston & Sons (featured)",
@@ -1283,13 +1293,13 @@
         "metal": "gold"
       }
     ],
-    "updatedAt": "2026-12-04T08:22:07.494Z"
+    "updatedAt": "2026-12-04T17:09:04.732Z"
   },
   "derived": {
     "usdMyrMid": 4.1679,
-    "goldMyrPerGram": 488.22,
-    "silverMyrPerGram": 5.81,
-    "platinumMyrPerGram": 177.61
+    "goldMyrPerGram": 504.6,
+    "silverMyrPerGram": 6.19,
+    "platinumMyrPerGram": 183.83
   },
   "sourceStatus": [
     {
