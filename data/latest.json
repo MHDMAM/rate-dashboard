@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T05:01:25.001Z",
+  "updatedAt": "2026-12-05T14:07:04.740Z",
   "metals": {
     "goldApi": {
       "source": "gold-api.com",
@@ -8,7 +8,7 @@
       "gold": 3795.149902,
       "silver": 46.3535,
       "platinum": 1378.900024,
-      "updatedAt": "2026-12-05T05:01:16Z"
+      "updatedAt": "2026-12-05T14:06:46Z"
     },
     "goldPriceOrg": null
   },
@@ -829,8 +829,13 @@
     "rates": [
       {
         "code": "USD",
-        "buy": 153.5,
-        "sell": 154.5
+        "buy": 155.5,
+        "sell": 156.5
+      },
+      {
+        "code": "EUR",
+        "buy": 169,
+        "sell": 10
       },
       {
         "code": "TRY",
@@ -838,17 +843,12 @@
         "sell": 6743
       },
       {
-        "code": "SAR",
-        "buy": 40,
-        "sell": 50
-      },
-      {
         "code": "AED",
-        "buy": 41.37,
-        "sell": 42.06
+        "buy": 41.91,
+        "sell": 42.61
       }
     ],
-    "updatedAt": "2026-12-05T05:01:24.017Z"
+    "updatedAt": "2026-12-05T14:07:04.740Z"
   },
   "spTodayGold": {
     "source": "SP-Today (gold)",
@@ -1034,7 +1034,7 @@
         "url": "https://www.astonandsons.com.my/product/samoa-lucky-coin-maneki-neko-1-2-oz-silver-coloured-proof-coin/"
       }
     ],
-    "updatedAt": "2026-12-05T05:01:20.394Z"
+    "updatedAt": "2026-12-05T14:07:00.697Z"
   },
   "featuredProducts": {
     "source": "Aston & Sons (featured)",
@@ -1293,7 +1293,7 @@
         "metal": "gold"
       }
     ],
-    "updatedAt": "2026-12-05T05:01:25.001Z"
+    "updatedAt": "2026-12-05T14:07:02.249Z"
   },
   "derived": {
     "usdMyrMid": 4.1859,
