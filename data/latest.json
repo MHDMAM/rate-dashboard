@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T04:42:02.365Z",
+  "updatedAt": "2026-12-06T13:56:54.478Z",
   "metals": {
     "goldApi": {
       "source": "gold-api.com",
@@ -8,7 +8,7 @@
       "gold": 3795.149902,
       "silver": 46.3535,
       "platinum": 1378.900024,
-      "updatedAt": "2026-12-06T04:41:47Z"
+      "updatedAt": "2026-12-06T13:56:48Z"
     },
     "goldPriceOrg": null
   },
@@ -1039,7 +1039,7 @@
         "url": "https://www.astonandsons.com.my/product/samoa-lucky-coin-maneki-neko-1-2-oz-silver-coloured-proof-coin/"
       }
     ],
-    "updatedAt": "2026-12-06T04:41:56.895Z"
+    "updatedAt": "2026-12-06T13:56:51.026Z"
   },
   "featuredProducts": {
     "source": "Aston & Sons (featured)",
@@ -1298,7 +1298,7 @@
         "metal": "gold"
       }
     ],
-    "updatedAt": "2026-12-06T04:41:57.472Z"
+    "updatedAt": "2026-12-06T13:56:51.482Z"
   },
   "derived": {
     "usdMyrMid": 4.1846,
@@ -1341,12 +1341,13 @@
     },
     {
       "name": "SP-Today",
-      "ok": true
+      "ok": false,
+      "error": "https://r.jina.ai/https://sp-today.com/en -> HTTP 401"
     },
     {
       "name": "SP-Today Gold",
       "ok": false,
-      "error": "no local gold prices parsed - page structure may have changed"
+      "error": "https://r.jina.ai/https://sp-today.com/en/gold -> HTTP 401"
     },
     {
       "name": "Aston & Sons",
