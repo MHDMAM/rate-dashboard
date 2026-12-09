@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-09T08:22:49.113Z",
+  "updatedAt": "2026-12-09T23:32:03.624Z",
   "metals": {
     "goldApi": {
       "source": "gold-api.com",
       "sourceUrl": "https://gold-api.com/",
       "unit": "USD/oz",
-      "gold": 3764.850098,
-      "silver": 45.122501,
-      "platinum": 1358.300049,
-      "updatedAt": "2026-12-09T08:22:35Z"
+      "gold": 3828.820068,
+      "silver": 46.973499,
+      "platinum": 1390.47998,
+      "updatedAt": "2026-12-09T23:31:37Z"
     },
     "goldPriceOrg": null
   },
@@ -192,37 +192,37 @@
       "sourceUrl": "https://www.frankfurter.app/",
       "base": "EUR",
       "rates": {
-        "AUD": 1.6488,
-        "BRL": 6.2513,
-        "CAD": 1.5469,
-        "CHF": 0.9278,
-        "CNY": 7.2381,
-        "CZK": 24.485,
-        "DKK": 7.4739,
-        "GBP": 0.8349,
-        "HKD": 8.4939,
-        "HUF": 368.8,
-        "IDR": 19955.01,
-        "ILS": 3.5457,
-        "INR": 100.369,
-        "ISK": 137,
-        "JPY": 174.25,
-        "KRW": 1430.54,
-        "MXN": 21.5791,
-        "MYR": 4.493,
-        "NOK": 10.6955,
-        "NZD": 2.0072,
-        "PHP": 69.62,
-        "PLN": 4.4483,
-        "RON": 5.3502,
-        "SEK": 11.2315,
-        "SGD": 1.4028,
-        "THB": 36.725,
-        "TRY": 55.3539,
-        "USD": 1.0846,
-        "ZAR": 18.8969
+        "AUD": 1.6507,
+        "BRL": 6.1893,
+        "CAD": 1.5491,
+        "CHF": 0.9303,
+        "CNY": 7.2617,
+        "CZK": 24.453,
+        "DKK": 7.4742,
+        "GBP": 0.8339,
+        "HKD": 8.5164,
+        "HUF": 368.08,
+        "IDR": 19992.38,
+        "ILS": 3.565,
+        "INR": 100.6385,
+        "ISK": 136.8,
+        "JPY": 175.38,
+        "KRW": 1435.52,
+        "MXN": 21.5384,
+        "MYR": 4.4972,
+        "NOK": 10.703,
+        "NZD": 2.0037,
+        "PHP": 69.807,
+        "PLN": 4.4498,
+        "RON": 5.349,
+        "SEK": 11.243,
+        "SGD": 1.4064,
+        "THB": 36.861,
+        "TRY": 55.5669,
+        "USD": 1.088,
+        "ZAR": 18.9299
       },
-      "updatedAt": "2026-12-08"
+      "updatedAt": "2026-12-09"
     }
   },
   "myCashRates": {
@@ -829,8 +829,13 @@
     "rates": [
       {
         "code": "USD",
-        "buy": 154.5,
+        "buy": 154.75,
         "sell": 155.25
+      },
+      {
+        "code": "EUR",
+        "buy": 168,
+        "sell": 30
       },
       {
         "code": "TRY",
@@ -840,15 +845,15 @@
       {
         "code": "SAR",
         "buy": 40,
-        "sell": 76
+        "sell": 83
       },
       {
         "code": "AED",
-        "buy": 41.64,
+        "buy": 41.71,
         "sell": 42.27
       }
     ],
-    "updatedAt": "2026-12-09T08:22:43.143Z"
+    "updatedAt": "2026-12-09T23:31:59.726Z"
   },
   "spTodayGold": {
     "source": "SP-Today (gold)",
@@ -1034,7 +1039,7 @@
         "url": "https://www.astonandsons.com.my/product/niue-maneki-neko-1-oz-silver-proof-coin-gold-plated-coloured-proof/"
       }
     ],
-    "updatedAt": "2026-12-09T08:22:40.309Z"
+    "updatedAt": "2026-12-09T23:31:50.917Z"
   },
   "featuredProducts": {
     "source": "Aston & Sons (featured)",
@@ -1293,13 +1298,13 @@
         "metal": "gold"
       }
     ],
-    "updatedAt": "2026-12-09T08:22:49.113Z"
+    "updatedAt": "2026-12-09T23:32:03.624Z"
   },
   "derived": {
     "usdMyrMid": 4.1433,
-    "goldMyrPerGram": 501.51,
-    "silverMyrPerGram": 6.01,
-    "platinumMyrPerGram": 180.94
+    "goldMyrPerGram": 510.03,
+    "silverMyrPerGram": 6.26,
+    "platinumMyrPerGram": 185.22
   },
   "sourceStatus": [
     {
