@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T04:56:26.904Z",
+  "updatedAt": "2026-12-13T19:39:12.704Z",
   "metals": {
     "goldApi": {
       "source": "gold-api.com",
@@ -8,7 +8,7 @@
       "gold": 3731.419922,
       "silver": 43.845501,
       "platinum": 1310.199951,
-      "updatedAt": "2026-12-13T04:55:57Z"
+      "updatedAt": "2026-12-13T19:38:59Z"
     },
     "goldPriceOrg": null
   },
@@ -829,13 +829,13 @@
     "rates": [
       {
         "code": "USD",
-        "buy": 155.75,
-        "sell": 156.25
+        "buy": 156,
+        "sell": 156.5
       },
       {
         "code": "EUR",
         "buy": 169,
-        "sell": 40
+        "sell": 70
       },
       {
         "code": "TRY",
@@ -845,15 +845,15 @@
       {
         "code": "SAR",
         "buy": 41,
-        "sell": 9
+        "sell": 16
       },
       {
         "code": "AED",
-        "buy": 41.98,
-        "sell": 42.54
+        "buy": 42.05,
+        "sell": 42.61
       }
     ],
-    "updatedAt": "2026-12-13T04:56:25.251Z"
+    "updatedAt": "2026-12-13T19:39:12.704Z"
   },
   "spTodayGold": {
     "source": "SP-Today (gold)",
@@ -1345,7 +1345,8 @@
     },
     {
       "name": "SP-Today Gold",
-      "ok": true
+      "ok": false,
+      "error": "no local gold prices parsed - page structure may have changed"
     },
     {
       "name": "Aston & Sons",
