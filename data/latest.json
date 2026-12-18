@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-18T09:19:29.141Z",
+  "updatedAt": "2026-12-18T15:52:54.383Z",
   "metals": {
     "goldApi": {
       "source": "gold-api.com",
       "sourceUrl": "https://gold-api.com/",
       "unit": "USD/oz",
-      "gold": 3650.590088,
-      "silver": 42.511501,
-      "platinum": 1311.099976,
-      "updatedAt": "2026-12-18T09:19:09Z"
+      "gold": 3633.560059,
+      "silver": 42.373501,
+      "platinum": 1320.73999,
+      "updatedAt": "2026-12-18T15:50:39Z"
     },
     "goldPriceOrg": null
   },
@@ -853,7 +853,7 @@
         "sell": 43.15
       }
     ],
-    "updatedAt": "2026-12-18T09:19:24.150Z"
+    "updatedAt": "2026-12-18T15:50:52.183Z"
   },
   "spTodayGold": {
     "source": "SP-Today (gold)",
@@ -861,10 +861,10 @@
     "items": [
       {
         "label": "21K",
-        "price": 16450
+        "price": 16350
       }
     ],
-    "updatedAt": "2026-12-16T03:57:42.240Z"
+    "updatedAt": "2026-12-18T15:50:49.258Z"
   },
   "astonAndSons": {
     "source": "Aston & Sons",
@@ -873,21 +873,21 @@
       {
         "name": "PAMP Coca-Cola® 95th Anniversary Santa – 1 Gram Gold Bar (Limited Edition)",
         "category": "Gold 1 Gram",
-        "price": 790,
+        "price": 787,
         "currency": "MYR",
         "url": "https://www.astonandsons.com.my/product/pamp-coca-cola-95th-anniversary-santa-1-gram-gold-bar-limited-edition/"
       },
       {
         "name": "Peanuts Christmas Gift – 0.5 Gram Gold Bar (Limited Edition) (Made by PAMP)",
         "category": "Gold 1g & Below",
-        "price": 457,
+        "price": 455,
         "currency": "MYR",
         "url": "https://www.astonandsons.com.my/product/peanuts-christmas-gift-0-5-gram-gold-bar-limited-edition-made-by-pamp/"
       },
       {
         "name": "Peanuts Campfire – 5 Gram Gold Bar (Limited Edition) (Made by PAMP)",
         "category": "Gold Above 1g",
-        "price": 2902,
+        "price": 2893,
         "currency": "MYR",
         "url": "https://www.astonandsons.com.my/product/peanuts-campfire-5-gram-gold-bar-limited-edition-made-by-pamp/"
       },
@@ -901,56 +901,56 @@
       {
         "name": "PAMP Suisse Lunar Legend Year of the Goat 2027 – Legend of the Three Goats 5 Gram Gold Bar",
         "category": "Gold 1g & Above",
-        "price": 2802,
+        "price": 2794,
         "currency": "MYR",
         "url": "https://www.astonandsons.com.my/product/pamp-suisse-lunar-legend-year-of-the-goat-2027-legend-of-the-three-goats-5-gram-gold-bar/"
       },
       {
         "name": "PAMP Suisse Lunar Legend Year of the Goat 2027 – Legend of the Three Goats 1 oz Gold Bar",
         "category": "Gold 1g & Above",
-        "price": 16512,
+        "price": 16462,
         "currency": "MYR",
         "url": "https://www.astonandsons.com.my/product/pamp-suisse-lunar-legend-year-of-the-goat-2027-legend-of-the-three-goats-1-oz-gold-bar/"
       },
       {
         "name": "Sprite® Bottle Cap Set: 1.2g Gold + 6g Silver Coin (with Box & COA) (Limited Edition) (Made by Pamp)",
         "category": "Gold Above 1g",
-        "price": 1619,
+        "price": 1613,
         "currency": "MYR",
         "url": "https://www.astonandsons.com.my/product/sprite-bottle-cap-set-1-2g-gold-6g-silver-coin-with-box-coa-limited-edition-made-by-pamp/"
       },
       {
         "name": "PAMP Coca-Cola® Polar Bear Hugs – 5 Gram Gold Bar (Limited Edition) (Version 3)",
         "category": "Gold Above 1g",
-        "price": 2962,
+        "price": 2952,
         "currency": "MYR",
         "url": "https://www.astonandsons.com.my/product/pamp-coca-cola-polar-bear-hugs-5-gram-gold-bar-limited-edition-version-3/"
       },
       {
         "name": "Sprite® 65th Anniversary – 1 Gram Gold Bar (Limited Edition) (Made by Pamp)",
         "category": "Gold 1 Gram",
-        "price": 752,
+        "price": 750,
         "currency": "MYR",
         "url": "https://www.astonandsons.com.my/product/sprite-1-gram-gold-bar-limited-edition-made-by-pamp/"
       },
       {
         "name": "PAMP Fender® Guitar Pick – Telecaster 75th Anniversary – 5 Gram Gold Bar (Limited Edition)",
         "category": "Gold Above 1g",
-        "price": 3236,
+        "price": 3226,
         "currency": "MYR",
         "url": "https://www.astonandsons.com.my/product/pamp-fender-guitar-pick-telecaster-75th-anniversary-5-gram-gold-bar-limited-edition/"
       },
       {
         "name": "Fanta® – 1 Gram Gold Bar (Limited Edition) (Made By Pamp)",
         "category": "Gold 1 Gram",
-        "price": 746,
+        "price": 743,
         "currency": "MYR",
         "url": "https://www.astonandsons.com.my/product/fanta-1-gram-gold-bar-limited-edition-made-by-pamp/"
       },
       {
         "name": "Peanuts – It’s the Great Pumpkin, Charlie Brown 60th Anniversary – 0.5 Gram Gold Bar (Limited Edition) (Made by Pamp)",
         "category": "Gold 1g & Below",
-        "price": 444,
+        "price": 442,
         "currency": "MYR",
         "url": "https://www.astonandsons.com.my/product/peanuts-its-the-great-pumpkin-charlie-brown-60th-anniversary-0-5-gram-gold-bar-limited-edition/"
       },
@@ -971,14 +971,14 @@
       {
         "name": "PAMP Suisse Lunar Legend Year of the Goat 2027 – Legend of the Three Goats 10 Gram Silver Bar",
         "category": "Silver Bars",
-        "price": 196,
+        "price": 195,
         "currency": "MYR",
         "url": "https://www.astonandsons.com.my/product/pamp-suisse-lunar-legend-year-of-the-goat-2027-legend-of-the-three-goats-10-gram-silver-bar/"
       },
       {
         "name": "Sprite® Bottle Cap Set: 1.2g Gold + 6g Silver Coin (with Box & COA) (Limited Edition) (Made by Pamp)",
         "category": "Gold Above 1g",
-        "price": 1619,
+        "price": 1613,
         "currency": "MYR",
         "url": "https://www.astonandsons.com.my/product/sprite-bottle-cap-set-1-2g-gold-6g-silver-coin-with-box-coa-limited-edition-made-by-pamp/"
       },
@@ -1006,7 +1006,7 @@
       {
         "name": "PAMP Suisse Good Luck Phoenix 1 oz Silver Bar (Limited Edition)",
         "category": "Silver Bars",
-        "price": 433,
+        "price": 432,
         "currency": "MYR",
         "url": "https://www.astonandsons.com.my/product/pamp-suisse-good-luck-phoenix-1-oz-silver-bar-limited-edition/"
       },
@@ -1039,7 +1039,7 @@
         "url": "https://www.astonandsons.com.my/product/niue-maneki-neko-1-oz-silver-proof-coin-gold-plated-coloured-proof/"
       }
     ],
-    "updatedAt": "2026-12-18T09:19:20.475Z"
+    "updatedAt": "2026-12-18T15:50:52.298Z"
   },
   "featuredProducts": {
     "source": "Aston & Sons (featured)",
@@ -1048,7 +1048,7 @@
         "name": "Heraeus 1 kg (Kilogram) Gold Cast Bar – 999.9 Fine Gold",
         "url": "https://www.astonandsons.com.my/product/heraeus-1-kg-kilogram-gold-cast-bar-999-9-fine-gold/",
         "image": null,
-        "price": 501769,
+        "price": 499109,
         "inStock": true,
         "stockCount": null,
         "weightGrams": 1000,
@@ -1070,33 +1070,11 @@
         "name": "PAMP 1/2 Kilobar Gold Cast Bar",
         "url": "https://www.astonandsons.com.my/product/pamp-1-2-kilobar-gold-cast-bar/",
         "image": null,
-        "price": 252332,
+        "price": 251573,
         "inStock": false,
         "stockCount": null,
         "weightGrams": 500,
         "weightLabel": "500g",
-        "metal": "gold"
-      },
-      {
-        "name": "PAMP Rosa 100 Grams Gold Bar",
-        "url": "https://www.astonandsons.com.my/product/pamp-rosa-100-grams-gold-bar/",
-        "image": null,
-        "price": 51037,
-        "inStock": true,
-        "stockCount": 3,
-        "weightGrams": 100,
-        "weightLabel": "100g",
-        "metal": "gold"
-      },
-      {
-        "name": "PAMP 100 Grams Gold Cast Bar",
-        "url": "https://www.astonandsons.com.my/product/pamp-100-grams-gold-cast-bar/",
-        "image": null,
-        "price": 50891,
-        "inStock": true,
-        "stockCount": null,
-        "weightGrams": 100,
-        "weightLabel": "100g",
         "metal": "gold"
       },
       {
@@ -1111,10 +1089,32 @@
         "metal": "gold"
       },
       {
+        "name": "PAMP Rosa 100 Grams Gold Bar",
+        "url": "https://www.astonandsons.com.my/product/pamp-rosa-100-grams-gold-bar/",
+        "image": null,
+        "price": 50884,
+        "inStock": true,
+        "stockCount": 3,
+        "weightGrams": 100,
+        "weightLabel": "100g",
+        "metal": "gold"
+      },
+      {
+        "name": "PAMP 100 Grams Gold Cast Bar",
+        "url": "https://www.astonandsons.com.my/product/pamp-100-grams-gold-cast-bar/",
+        "image": null,
+        "price": 50738,
+        "inStock": true,
+        "stockCount": null,
+        "weightGrams": 100,
+        "weightLabel": "100g",
+        "metal": "gold"
+      },
+      {
         "name": "Heraeus 100 Gram Gold Cast Bar – 999.9 Fine Gold",
         "url": "https://www.astonandsons.com.my/product/heraeus-100-gram-gold-cast-bar-999-9-fine-gold/",
         "image": null,
-        "price": 50435,
+        "price": 50284,
         "inStock": true,
         "stockCount": null,
         "weightGrams": 100,
@@ -1125,7 +1125,7 @@
         "name": "PAMP Fortuna 50 Grams Gold Bar",
         "url": "https://www.astonandsons.com.my/product/pamp-fortuna-50-grams-gold-bar/",
         "image": null,
-        "price": 25662,
+        "price": 25585,
         "inStock": true,
         "stockCount": 3,
         "weightGrams": 50,
@@ -1136,7 +1136,7 @@
         "name": "PAMP Rosa 50 Grams Gold Bar",
         "url": "https://www.astonandsons.com.my/product/pamp-rosa-50-grams-gold-bar/",
         "image": null,
-        "price": 25599,
+        "price": 25522,
         "inStock": true,
         "stockCount": 2,
         "weightGrams": 50,
@@ -1147,7 +1147,7 @@
         "name": "PAMP 50 Grams Gold Cast Bar",
         "url": "https://www.astonandsons.com.my/product/pamp-50-grams-gold-cast-bar/",
         "image": null,
-        "price": 25534,
+        "price": 25457,
         "inStock": true,
         "stockCount": null,
         "weightGrams": 50,
@@ -1180,7 +1180,7 @@
         "name": "PAMP Suisse 999.9 Pure 1Oz Gold Bar",
         "url": "https://www.astonandsons.com.my/product/2023-pamp-suisse-999-9-pure-1oz-gold-bar/",
         "image": null,
-        "price": 16194,
+        "price": 16145,
         "inStock": false,
         "stockCount": null,
         "weightGrams": 31.1034768,
@@ -1191,7 +1191,7 @@
         "name": "PAMP Rosa 20 Grams Gold Bar",
         "url": "https://www.astonandsons.com.my/product/pamp-rosa-20-grams-gold-bar/",
         "image": null,
-        "price": 10515,
+        "price": 10483,
         "inStock": false,
         "stockCount": null,
         "weightGrams": 20,
@@ -1202,7 +1202,7 @@
         "name": "PAMP Fortuna 20 Grams Gold Bar",
         "url": "https://www.astonandsons.com.my/product/pamp-fortuna-20-grams-gold-bar/",
         "image": null,
-        "price": 10515,
+        "price": 10483,
         "inStock": true,
         "stockCount": null,
         "weightGrams": 20,
@@ -1224,7 +1224,7 @@
         "name": "PAMP Fortuna 10 Grams Gold Bar",
         "url": "https://www.astonandsons.com.my/product/pamp-fortuna-10-grams-gold-bar/",
         "image": null,
-        "price": 5353,
+        "price": 5337,
         "inStock": true,
         "stockCount": null,
         "weightGrams": 10,
@@ -1235,7 +1235,7 @@
         "name": "PAMP Rosa 10 Grams Gold Bar",
         "url": "https://www.astonandsons.com.my/product/pamp-rosa-10-grams-gold-bar/",
         "image": null,
-        "price": 5353,
+        "price": 5337,
         "inStock": false,
         "stockCount": null,
         "weightGrams": 10,
@@ -1243,10 +1243,10 @@
         "metal": "gold"
       },
       {
-        "name": "Al Etihad - Mecca 5 Grams Gold Pendant 999.9",
-        "url": "https://www.astonandsons.com.my/product/al-etihad-mecca-5-grams-gold-pendant-999-9/",
+        "name": "Al Etihad - Sunflower 5 Grams Gold Hanger 999.9",
+        "url": "https://www.astonandsons.com.my/product/al-etihad-sunflower-5-grams-gold-hanger-999-9/",
         "image": null,
-        "price": 2766,
+        "price": 2757,
         "inStock": false,
         "stockCount": null,
         "weightGrams": 5,
@@ -1254,8 +1254,8 @@
         "metal": "gold"
       },
       {
-        "name": "Al Etihad - Sunflower 5 Grams Gold Hanger 999.9",
-        "url": "https://www.astonandsons.com.my/product/al-etihad-sunflower-5-grams-gold-hanger-999-9/",
+        "name": "Al Etihad - Mecca 5 Grams Gold Pendant 999.9",
+        "url": "https://www.astonandsons.com.my/product/al-etihad-mecca-5-grams-gold-pendant-999-9/",
         "image": null,
         "price": 2757,
         "inStock": false,
@@ -1298,13 +1298,13 @@
         "metal": "gold"
       }
     ],
-    "updatedAt": "2026-12-18T09:19:29.141Z"
+    "updatedAt": "2026-12-18T15:52:54.383Z"
   },
   "derived": {
     "usdMyrMid": 4.1822,
-    "goldMyrPerGram": 490.86,
-    "silverMyrPerGram": 5.72,
-    "platinumMyrPerGram": 176.29
+    "goldMyrPerGram": 488.57,
+    "silverMyrPerGram": 5.7,
+    "platinumMyrPerGram": 177.59
   },
   "sourceStatus": [
     {
@@ -1345,8 +1345,7 @@
     },
     {
       "name": "SP-Today Gold",
-      "ok": false,
-      "error": "no local gold prices parsed - page structure may have changed"
+      "ok": true
     },
     {
       "name": "Aston & Sons",
