@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:47:02.302Z",
+  "updatedAt": "2026-12-19T18:51:53.971Z",
   "metals": {
     "goldApi": {
       "source": "gold-api.com",
@@ -8,7 +8,7 @@
       "gold": 3657.75,
       "silver": 42.906502,
       "platinum": 1326.349976,
-      "updatedAt": "2026-12-19T14:44:41Z"
+      "updatedAt": "2026-12-19T18:51:41Z"
     },
     "goldPriceOrg": null
   },
@@ -1330,21 +1330,23 @@
     },
     {
       "name": "SP-Today",
-      "ok": true
+      "ok": false,
+      "error": "https://r.jina.ai/https://sp-today.com/en -> HTTP 401"
     },
     {
       "name": "SP-Today Gold",
       "ok": false,
-      "error": "no local gold prices parsed - page structure may have changed"
+      "error": "https://r.jina.ai/https://sp-today.com/en/gold -> HTTP 401"
     },
     {
       "name": "Aston & Sons",
       "ok": false,
-      "error": "https://www.astonandsons.com.my/product-category/gold-bars/ -> HTTP 503"
+      "error": "fetch failed"
     },
     {
       "name": "Aston & Sons (featured)",
-      "ok": true
+      "ok": false,
+      "error": "no featured products parsed"
     }
   ]
 }
