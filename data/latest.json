@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T08:44:55.739Z",
+  "updatedAt": "2026-12-20T14:52:26.524Z",
   "metals": {
     "goldApi": {
       "source": "gold-api.com",
@@ -8,7 +8,7 @@
       "gold": 3657.75,
       "silver": 42.906502,
       "platinum": 1326.349976,
-      "updatedAt": "2026-12-20T08:44:31Z"
+      "updatedAt": "2026-12-20T14:52:02Z"
     },
     "goldPriceOrg": null
   },
@@ -829,31 +829,31 @@
     "rates": [
       {
         "code": "USD",
-        "buy": 145,
-        "sell": 147
+        "buy": 148.5,
+        "sell": 150
       },
       {
         "code": "EUR",
-        "buy": 157,
-        "sell": 70
+        "buy": 161,
+        "sell": 50
       },
       {
         "code": "TRY",
-        "buy": 2026,
-        "sell": 12
+        "buy": 50,
+        "sell": 6743
       },
       {
         "code": "SAR",
-        "buy": 38,
-        "sell": 25
+        "buy": 39,
+        "sell": 18
       },
       {
         "code": "AED",
-        "buy": 39.08,
-        "sell": 40.02
+        "buy": 40.02,
+        "sell": 40.84
       }
     ],
-    "updatedAt": "2026-12-20T02:42:46.496Z"
+    "updatedAt": "2026-12-20T14:52:26.524Z"
   },
   "spTodayGold": {
     "source": "SP-Today (gold)",
@@ -1039,7 +1039,7 @@
         "url": "https://www.astonandsons.com.my/product/niue-maneki-neko-1-oz-silver-proof-coin-gold-plated-coloured-proof/"
       }
     ],
-    "updatedAt": "2026-12-20T02:42:45.784Z"
+    "updatedAt": "2026-12-20T14:52:21.138Z"
   },
   "featuredProducts": {
     "source": "Aston & Sons (featured)",
@@ -1298,7 +1298,7 @@
         "metal": "gold"
       }
     ],
-    "updatedAt": "2026-12-20T02:42:44.916Z"
+    "updatedAt": "2026-12-20T14:52:22.341Z"
   },
   "derived": {
     "usdMyrMid": 4.1856,
@@ -1341,23 +1341,20 @@
     },
     {
       "name": "SP-Today",
-      "ok": false,
-      "error": "https://r.jina.ai/https://sp-today.com/en -> HTTP 401"
+      "ok": true
     },
     {
       "name": "SP-Today Gold",
       "ok": false,
-      "error": "https://r.jina.ai/https://sp-today.com/en/gold -> HTTP 401"
+      "error": "no local gold prices parsed - page structure may have changed"
     },
     {
       "name": "Aston & Sons",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true
     },
     {
       "name": "Aston & Sons (featured)",
-      "ok": false,
-      "error": "no featured products parsed"
+      "ok": true
     }
   ]
 }
