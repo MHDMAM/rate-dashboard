@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-21T02:58:42.750Z",
+  "updatedAt": "2026-12-21T10:05:00.817Z",
   "metals": {
     "goldApi": {
       "source": "gold-api.com",
       "sourceUrl": "https://gold-api.com/",
       "unit": "USD/oz",
-      "gold": 3648.27002,
-      "silver": 43.012001,
-      "platinum": 1329.069946,
-      "updatedAt": "2026-12-21T02:58:32Z"
+      "gold": 3647.209961,
+      "silver": 42.794498,
+      "platinum": 1330.839966,
+      "updatedAt": "2026-12-21T10:03:33Z"
     },
     "goldPriceOrg": null
   },
@@ -829,13 +829,13 @@
     "rates": [
       {
         "code": "USD",
-        "buy": 148.5,
-        "sell": 150
+        "buy": 151,
+        "sell": 152
       },
       {
         "code": "EUR",
-        "buy": 161,
-        "sell": 50
+        "buy": 164,
+        "sell": 20
       },
       {
         "code": "TRY",
@@ -845,15 +845,15 @@
       {
         "code": "SAR",
         "buy": 39,
-        "sell": 18
+        "sell": 84
       },
       {
         "code": "AED",
-        "buy": 40.02,
-        "sell": 40.84
+        "buy": 40.7,
+        "sell": 41.38
       }
     ],
-    "updatedAt": "2026-12-20T18:55:30.238Z"
+    "updatedAt": "2026-12-21T10:03:44.158Z"
   },
   "spTodayGold": {
     "source": "SP-Today (gold)",
@@ -1039,7 +1039,7 @@
         "url": "https://www.astonandsons.com.my/product/niue-maneki-neko-1-oz-silver-proof-coin-gold-plated-coloured-proof/"
       }
     ],
-    "updatedAt": "2026-12-20T18:55:25.744Z"
+    "updatedAt": "2026-12-21T10:04:23.814Z"
   },
   "featuredProducts": {
     "source": "Aston & Sons (featured)",
@@ -1070,7 +1070,7 @@
         "name": "PAMP 1/2 Kilobar Gold Cast Bar",
         "url": "https://www.astonandsons.com.my/product/pamp-1-2-kilobar-gold-cast-bar/",
         "image": null,
-        "price": 251573,
+        "price": 252026,
         "inStock": false,
         "stockCount": null,
         "weightGrams": 500,
@@ -1158,7 +1158,7 @@
         "name": "Heraeus 50 Gram Gold Cast Bar – 999.9 Fine Gold",
         "url": "https://www.astonandsons.com.my/product/heraeus-50-gram-gold-cast-bar-999-9-fine-gold/",
         "image": null,
-        "price": 25185,
+        "price": 25231,
         "inStock": true,
         "stockCount": null,
         "weightGrams": 50,
@@ -1180,7 +1180,7 @@
         "name": "PAMP Suisse 999.9 Pure 1Oz Gold Bar",
         "url": "https://www.astonandsons.com.my/product/2023-pamp-suisse-999-9-pure-1oz-gold-bar/",
         "image": null,
-        "price": 16145,
+        "price": 16175,
         "inStock": false,
         "stockCount": null,
         "weightGrams": 31.1034768,
@@ -1213,7 +1213,7 @@
         "name": "Al Etihad - Mecca 10 Grams Gold Bar 999.9",
         "url": "https://www.astonandsons.com.my/product/al-etihad-mecca-10-grams-gold-bar-999-9/",
         "image": null,
-        "price": 5506,
+        "price": 5516,
         "inStock": false,
         "stockCount": null,
         "weightGrams": 10,
@@ -1243,21 +1243,10 @@
         "metal": "gold"
       },
       {
-        "name": "Al Etihad - Sunflower 5 Grams Gold Hanger 999.9",
-        "url": "https://www.astonandsons.com.my/product/al-etihad-sunflower-5-grams-gold-hanger-999-9/",
-        "image": null,
-        "price": 2757,
-        "inStock": false,
-        "stockCount": null,
-        "weightGrams": 5,
-        "weightLabel": "5g",
-        "metal": "gold"
-      },
-      {
         "name": "Al Etihad - Mecca 5 Grams Gold Pendant 999.9",
         "url": "https://www.astonandsons.com.my/product/al-etihad-mecca-5-grams-gold-pendant-999-9/",
         "image": null,
-        "price": 2757,
+        "price": 2762,
         "inStock": false,
         "stockCount": null,
         "weightGrams": 5,
@@ -1267,6 +1256,17 @@
       {
         "name": "Al Etihad - Daffodils 5 Grams Gold Pendant 999.9",
         "url": "https://www.astonandsons.com.my/product/al-etihad-daffodils-5-grams-gold-pendant-999-9/",
+        "image": null,
+        "price": 2762,
+        "inStock": false,
+        "stockCount": null,
+        "weightGrams": 5,
+        "weightLabel": "5g",
+        "metal": "gold"
+      },
+      {
+        "name": "Al Etihad - Sunflower 5 Grams Gold Hanger 999.9",
+        "url": "https://www.astonandsons.com.my/product/al-etihad-sunflower-5-grams-gold-hanger-999-9/",
         "image": null,
         "price": 2757,
         "inStock": false,
@@ -1298,13 +1298,13 @@
         "metal": "gold"
       }
     ],
-    "updatedAt": "2026-12-20T18:56:08.445Z"
+    "updatedAt": "2026-12-21T10:05:00.817Z"
   },
   "derived": {
     "usdMyrMid": 4.1859,
-    "goldMyrPerGram": 490.99,
-    "silverMyrPerGram": 5.79,
-    "platinumMyrPerGram": 178.87
+    "goldMyrPerGram": 490.84,
+    "silverMyrPerGram": 5.76,
+    "platinumMyrPerGram": 179.11
   },
   "sourceStatus": [
     {
@@ -1341,23 +1341,20 @@
     },
     {
       "name": "SP-Today",
-      "ok": false,
-      "error": "https://r.jina.ai/https://sp-today.com/en -> HTTP 401"
+      "ok": true
     },
     {
       "name": "SP-Today Gold",
       "ok": false,
-      "error": "https://r.jina.ai/https://sp-today.com/en/gold -> HTTP 401"
+      "error": "no local gold prices parsed - page structure may have changed"
     },
     {
       "name": "Aston & Sons",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true
     },
     {
       "name": "Aston & Sons (featured)",
-      "ok": false,
-      "error": "no featured products parsed"
+      "ok": true
     }
   ]
 }
