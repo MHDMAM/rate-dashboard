@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-22T04:43:50.851Z",
+  "updatedAt": "2026-12-22T12:10:32.743Z",
   "metals": {
     "goldApi": {
       "source": "gold-api.com",
       "sourceUrl": "https://gold-api.com/",
       "unit": "USD/oz",
-      "gold": 3598.060059,
-      "silver": 41.546501,
-      "platinum": 1316.069946,
-      "updatedAt": "2026-12-22T04:43:35Z"
+      "gold": 3592.449951,
+      "silver": 41.023998,
+      "platinum": 1312.689941,
+      "updatedAt": "2026-12-22T12:07:06Z"
     },
     "goldPriceOrg": null
   },
@@ -829,13 +829,13 @@
     "rates": [
       {
         "code": "USD",
-        "buy": 148.5,
-        "sell": 149.5
+        "buy": 144,
+        "sell": 145.5
       },
       {
         "code": "EUR",
-        "buy": 161,
-        "sell": 50
+        "buy": 156,
+        "sell": 60
       },
       {
         "code": "TRY",
@@ -844,16 +844,16 @@
       },
       {
         "code": "SAR",
-        "buy": 39,
-        "sell": 18
+        "buy": 37,
+        "sell": 99
       },
       {
         "code": "AED",
-        "buy": 40.02,
-        "sell": 40.7
+        "buy": 38.81,
+        "sell": 39.61
       }
     ],
-    "updatedAt": "2026-12-22T04:43:50.850Z"
+    "updatedAt": "2026-12-22T12:07:34.924Z"
   },
   "spTodayGold": {
     "source": "SP-Today (gold)",
@@ -1045,17 +1045,6 @@
     "source": "Aston & Sons (featured)",
     "products": [
       {
-        "name": "Heraeus 1 kg (Kilogram) Gold Cast Bar – 999.9 Fine Gold",
-        "url": "https://www.astonandsons.com.my/product/heraeus-1-kg-kilogram-gold-cast-bar-999-9-fine-gold/",
-        "image": null,
-        "price": 499109,
-        "inStock": true,
-        "stockCount": null,
-        "weightGrams": 1000,
-        "weightLabel": "1kg",
-        "metal": "gold"
-      },
-      {
         "name": "PAMP Silver 1 Kilobar Cast Bar",
         "url": "https://www.astonandsons.com.my/product/pamp-silver-1-kilobar-cast-bar/",
         "image": null,
@@ -1081,7 +1070,7 @@
         "name": "PAMP Fortuna 100 Grams Gold Bar",
         "url": "https://www.astonandsons.com.my/product/pamp-fortuna-100-grams-gold-bar/",
         "image": null,
-        "price": 50884,
+        "price": 50160,
         "inStock": true,
         "stockCount": 3,
         "weightGrams": 100,
@@ -1092,7 +1081,7 @@
         "name": "PAMP Rosa 100 Grams Gold Bar",
         "url": "https://www.astonandsons.com.my/product/pamp-rosa-100-grams-gold-bar/",
         "image": null,
-        "price": 50884,
+        "price": 50160,
         "inStock": true,
         "stockCount": 3,
         "weightGrams": 100,
@@ -1103,7 +1092,7 @@
         "name": "PAMP 100 Grams Gold Cast Bar",
         "url": "https://www.astonandsons.com.my/product/pamp-100-grams-gold-cast-bar/",
         "image": null,
-        "price": 50738,
+        "price": 50000,
         "inStock": true,
         "stockCount": null,
         "weightGrams": 100,
@@ -1114,7 +1103,7 @@
         "name": "Heraeus 100 Gram Gold Cast Bar – 999.9 Fine Gold",
         "url": "https://www.astonandsons.com.my/product/heraeus-100-gram-gold-cast-bar-999-9-fine-gold/",
         "image": null,
-        "price": 50284,
+        "price": 49566,
         "inStock": true,
         "stockCount": null,
         "weightGrams": 100,
@@ -1125,7 +1114,7 @@
         "name": "PAMP Fortuna 50 Grams Gold Bar",
         "url": "https://www.astonandsons.com.my/product/pamp-fortuna-50-grams-gold-bar/",
         "image": null,
-        "price": 25585,
+        "price": 25222,
         "inStock": true,
         "stockCount": 3,
         "weightGrams": 50,
@@ -1136,7 +1125,7 @@
         "name": "PAMP Rosa 50 Grams Gold Bar",
         "url": "https://www.astonandsons.com.my/product/pamp-rosa-50-grams-gold-bar/",
         "image": null,
-        "price": 25522,
+        "price": 25160,
         "inStock": true,
         "stockCount": 2,
         "weightGrams": 50,
@@ -1147,7 +1136,7 @@
         "name": "PAMP 50 Grams Gold Cast Bar",
         "url": "https://www.astonandsons.com.my/product/pamp-50-grams-gold-cast-bar/",
         "image": null,
-        "price": 25457,
+        "price": 25087,
         "inStock": true,
         "stockCount": null,
         "weightGrams": 50,
@@ -1158,7 +1147,7 @@
         "name": "Heraeus 50 Gram Gold Cast Bar – 999.9 Fine Gold",
         "url": "https://www.astonandsons.com.my/product/heraeus-50-gram-gold-cast-bar-999-9-fine-gold/",
         "image": null,
-        "price": 25231,
+        "price": 24826,
         "inStock": true,
         "stockCount": null,
         "weightGrams": 50,
@@ -1202,7 +1191,7 @@
         "name": "PAMP Fortuna 20 Grams Gold Bar",
         "url": "https://www.astonandsons.com.my/product/pamp-fortuna-20-grams-gold-bar/",
         "image": null,
-        "price": 10483,
+        "price": 10337,
         "inStock": true,
         "stockCount": null,
         "weightGrams": 20,
@@ -1221,22 +1210,22 @@
         "metal": "gold"
       },
       {
-        "name": "PAMP Fortuna 10 Grams Gold Bar",
-        "url": "https://www.astonandsons.com.my/product/pamp-fortuna-10-grams-gold-bar/",
+        "name": "PAMP Rosa 10 Grams Gold Bar",
+        "url": "https://www.astonandsons.com.my/product/pamp-rosa-10-grams-gold-bar/",
         "image": null,
         "price": 5337,
-        "inStock": true,
+        "inStock": false,
         "stockCount": null,
         "weightGrams": 10,
         "weightLabel": "10g",
         "metal": "gold"
       },
       {
-        "name": "PAMP Rosa 10 Grams Gold Bar",
-        "url": "https://www.astonandsons.com.my/product/pamp-rosa-10-grams-gold-bar/",
+        "name": "PAMP Fortuna 10 Grams Gold Bar",
+        "url": "https://www.astonandsons.com.my/product/pamp-fortuna-10-grams-gold-bar/",
         "image": null,
-        "price": 5337,
-        "inStock": false,
+        "price": 5263,
+        "inStock": true,
         "stockCount": null,
         "weightGrams": 10,
         "weightLabel": "10g",
@@ -1298,13 +1287,13 @@
         "metal": "gold"
       }
     ],
-    "updatedAt": "2026-12-22T04:43:41.632Z"
+    "updatedAt": "2026-12-22T12:10:32.743Z"
   },
   "derived": {
     "usdMyrMid": 4.1871,
-    "goldMyrPerGram": 484.36,
-    "silverMyrPerGram": 5.59,
-    "platinumMyrPerGram": 177.17
+    "goldMyrPerGram": 483.61,
+    "silverMyrPerGram": 5.52,
+    "platinumMyrPerGram": 176.71
   },
   "sourceStatus": [
     {
@@ -1350,7 +1339,8 @@
     },
     {
       "name": "Aston & Sons",
-      "ok": true
+      "ok": false,
+      "error": "https://www.astonandsons.com.my/product-category/gold-bars/ -> HTTP 503"
     },
     {
       "name": "Aston & Sons (featured)",
