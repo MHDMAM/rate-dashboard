@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-22T12:10:32.743Z",
+  "updatedAt": "2026-12-22T19:12:51.690Z",
   "metals": {
     "goldApi": {
       "source": "gold-api.com",
       "sourceUrl": "https://gold-api.com/",
       "unit": "USD/oz",
-      "gold": 3592.449951,
-      "silver": 41.023998,
-      "platinum": 1312.689941,
-      "updatedAt": "2026-12-22T12:07:06Z"
+      "gold": 3594.590088,
+      "silver": 41.257999,
+      "platinum": 1318.400024,
+      "updatedAt": "2026-12-22T19:12:36Z"
     },
     "goldPriceOrg": null
   },
@@ -192,37 +192,37 @@
       "sourceUrl": "https://www.frankfurter.app/",
       "base": "EUR",
       "rates": {
-        "AUD": 1.6517,
-        "BRL": 6.0768,
-        "CAD": 1.5431,
-        "CHF": 0.9277,
-        "CNY": 7.1782,
-        "CZK": 24.491,
+        "AUD": 1.6458,
+        "BRL": 6.0686,
+        "CAD": 1.5345,
+        "CHF": 0.9247,
+        "CNY": 7.1692,
+        "CZK": 24.435,
         "DKK": 7.4757,
-        "GBP": 0.83743,
-        "HKD": 8.384,
-        "HUF": 365.4,
-        "IDR": 19679.73,
-        "ILS": 3.5601,
-        "INR": 98.906,
-        "ISK": 136.3,
-        "JPY": 173.05,
-        "KRW": 1427.52,
-        "MXN": 21.3899,
-        "MYR": 4.483,
-        "NOK": 10.6535,
-        "NZD": 1.9953,
-        "PHP": 68.824,
-        "PLN": 4.4253,
-        "RON": 5.3488,
-        "SEK": 11.2465,
-        "SGD": 1.3934,
-        "THB": 36.586,
-        "TRY": 55.0748,
-        "USD": 1.0707,
-        "ZAR": 18.9817
+        "GBP": 0.83609,
+        "HKD": 8.3749,
+        "HUF": 366.55,
+        "IDR": 19702.15,
+        "ILS": 3.582,
+        "INR": 99.1975,
+        "ISK": 136,
+        "JPY": 172.84,
+        "KRW": 1431.26,
+        "MXN": 21.4137,
+        "MYR": 4.4636,
+        "NOK": 10.609,
+        "NZD": 1.987,
+        "PHP": 68.657,
+        "PLN": 4.4338,
+        "RON": 5.349,
+        "SEK": 11.2555,
+        "SGD": 1.3909,
+        "THB": 36.448,
+        "TRY": 55.0132,
+        "USD": 1.069,
+        "ZAR": 19.0987
       },
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-22"
     }
   },
   "myCashRates": {
@@ -829,13 +829,13 @@
     "rates": [
       {
         "code": "USD",
-        "buy": 144,
-        "sell": 145.5
+        "buy": 145,
+        "sell": 146.5
       },
       {
         "code": "EUR",
-        "buy": 156,
-        "sell": 60
+        "buy": 157,
+        "sell": 70
       },
       {
         "code": "TRY",
@@ -844,16 +844,16 @@
       },
       {
         "code": "SAR",
-        "buy": 37,
-        "sell": 99
+        "buy": 38,
+        "sell": 25
       },
       {
         "code": "AED",
-        "buy": 38.81,
-        "sell": 39.61
+        "buy": 39.08,
+        "sell": 39.88
       }
     ],
-    "updatedAt": "2026-12-22T12:07:34.924Z"
+    "updatedAt": "2026-12-22T19:12:51.690Z"
   },
   "spTodayGold": {
     "source": "SP-Today (gold)",
@@ -861,10 +861,10 @@
     "items": [
       {
         "label": "21K",
-        "price": 16350
+        "price": 14750
       }
     ],
-    "updatedAt": "2026-12-18T15:50:49.258Z"
+    "updatedAt": "2026-12-22T19:12:50.739Z"
   },
   "astonAndSons": {
     "source": "Aston & Sons",
@@ -1039,11 +1039,22 @@
         "url": "https://www.astonandsons.com.my/product/niue-maneki-neko-1-oz-silver-proof-coin-gold-plated-coloured-proof/"
       }
     ],
-    "updatedAt": "2026-12-22T04:43:40.213Z"
+    "updatedAt": "2026-12-22T19:12:46.847Z"
   },
   "featuredProducts": {
     "source": "Aston & Sons (featured)",
     "products": [
+      {
+        "name": "Heraeus 1 kg (Kilogram) Gold Cast Bar – 999.9 Fine Gold",
+        "url": "https://www.astonandsons.com.my/product/heraeus-1-kg-kilogram-gold-cast-bar-999-9-fine-gold/",
+        "image": null,
+        "price": 499109,
+        "inStock": true,
+        "stockCount": null,
+        "weightGrams": 1000,
+        "weightLabel": "1kg",
+        "metal": "gold"
+      },
       {
         "name": "PAMP Silver 1 Kilobar Cast Bar",
         "url": "https://www.astonandsons.com.my/product/pamp-silver-1-kilobar-cast-bar/",
@@ -1287,13 +1298,13 @@
         "metal": "gold"
       }
     ],
-    "updatedAt": "2026-12-22T12:10:32.743Z"
+    "updatedAt": "2026-12-22T19:12:48.125Z"
   },
   "derived": {
     "usdMyrMid": 4.1871,
-    "goldMyrPerGram": 483.61,
-    "silverMyrPerGram": 5.52,
-    "platinumMyrPerGram": 176.71
+    "goldMyrPerGram": 483.89,
+    "silverMyrPerGram": 5.55,
+    "platinumMyrPerGram": 177.48
   },
   "sourceStatus": [
     {
@@ -1334,13 +1345,11 @@
     },
     {
       "name": "SP-Today Gold",
-      "ok": false,
-      "error": "no local gold prices parsed - page structure may have changed"
+      "ok": true
     },
     {
       "name": "Aston & Sons",
-      "ok": false,
-      "error": "https://www.astonandsons.com.my/product-category/gold-bars/ -> HTTP 503"
+      "ok": true
     },
     {
       "name": "Aston & Sons (featured)",
