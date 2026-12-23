@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-23T03:55:26.050Z",
+  "updatedAt": "2026-12-23T11:01:39.423Z",
   "metals": {
     "goldApi": {
       "source": "gold-api.com",
       "sourceUrl": "https://gold-api.com/",
       "unit": "USD/oz",
-      "gold": 3597.409912,
-      "silver": 41.276001,
-      "platinum": 1314.449951,
-      "updatedAt": "2026-12-23T03:55:07Z"
+      "gold": 3607.600098,
+      "silver": 41.576,
+      "platinum": 1332.050049,
+      "updatedAt": "2026-12-23T11:01:08Z"
     },
     "goldPriceOrg": null
   },
@@ -829,13 +829,13 @@
     "rates": [
       {
         "code": "USD",
-        "buy": 145,
-        "sell": 146.5
+        "buy": 142,
+        "sell": 144
       },
       {
         "code": "EUR",
-        "buy": 157,
-        "sell": 70
+        "buy": 154,
+        "sell": 40
       },
       {
         "code": "TRY",
@@ -844,16 +844,16 @@
       },
       {
         "code": "SAR",
-        "buy": 38,
-        "sell": 25
+        "buy": 37,
+        "sell": 46
       },
       {
         "code": "AED",
-        "buy": 39.08,
-        "sell": 39.88
+        "buy": 38.27,
+        "sell": 39.2
       }
     ],
-    "updatedAt": "2026-12-23T03:55:17.612Z"
+    "updatedAt": "2026-12-23T11:01:39.423Z"
   },
   "spTodayGold": {
     "source": "SP-Today (gold)",
@@ -1039,7 +1039,7 @@
         "url": "https://www.astonandsons.com.my/product/niue-maneki-neko-1-oz-silver-proof-coin-gold-plated-coloured-proof/"
       }
     ],
-    "updatedAt": "2026-12-22T19:12:46.847Z"
+    "updatedAt": "2026-12-23T11:01:35.625Z"
   },
   "featuredProducts": {
     "source": "Aston & Sons (featured)",
@@ -1298,13 +1298,13 @@
         "metal": "gold"
       }
     ],
-    "updatedAt": "2026-12-22T19:12:48.125Z"
+    "updatedAt": "2026-12-23T11:01:37.820Z"
   },
   "derived": {
     "usdMyrMid": 4.1758,
-    "goldMyrPerGram": 482.96,
-    "silverMyrPerGram": 5.54,
-    "platinumMyrPerGram": 176.47
+    "goldMyrPerGram": 484.33,
+    "silverMyrPerGram": 5.58,
+    "platinumMyrPerGram": 178.83
   },
   "sourceStatus": [
     {
@@ -1350,13 +1350,11 @@
     },
     {
       "name": "Aston & Sons",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true
     },
     {
       "name": "Aston & Sons (featured)",
-      "ok": false,
-      "error": "no featured products parsed"
+      "ok": true
     }
   ]
 }
