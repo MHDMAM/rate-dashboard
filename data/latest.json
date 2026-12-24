@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-24T03:58:31.014Z",
+  "updatedAt": "2026-12-24T11:10:12.629Z",
   "metals": {
     "goldApi": {
       "source": "gold-api.com",
       "sourceUrl": "https://gold-api.com/",
       "unit": "USD/oz",
-      "gold": 3634.949951,
-      "silver": 42.172001,
-      "platinum": 1367.5,
-      "updatedAt": "2026-12-24T03:58:09Z"
+      "gold": 3649.179932,
+      "silver": 42.535,
+      "platinum": 1392.449951,
+      "updatedAt": "2026-12-24T11:09:40Z"
     },
     "goldPriceOrg": null
   },
@@ -1039,7 +1039,7 @@
         "url": "https://www.astonandsons.com.my/product/niue-maneki-neko-1-oz-silver-proof-coin-gold-plated-coloured-proof/"
       }
     ],
-    "updatedAt": "2026-12-24T03:58:26.837Z"
+    "updatedAt": "2026-12-24T11:10:09.514Z"
   },
   "featuredProducts": {
     "source": "Aston & Sons (featured)",
@@ -1298,13 +1298,13 @@
         "metal": "gold"
       }
     ],
-    "updatedAt": "2026-12-24T03:58:27.280Z"
+    "updatedAt": "2026-12-24T11:10:10.212Z"
   },
   "derived": {
     "usdMyrMid": 4.17,
-    "goldMyrPerGram": 487.33,
-    "silverMyrPerGram": 5.65,
-    "platinumMyrPerGram": 183.34
+    "goldMyrPerGram": 489.24,
+    "silverMyrPerGram": 5.7,
+    "platinumMyrPerGram": 186.68
   },
   "sourceStatus": [
     {
