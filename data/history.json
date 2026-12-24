@@ -1,12 +1,5 @@
 [
   {
-    "t": "2026-09-19T07:17:14.881Z",
-    "goldUsdOz": 4379,
-    "silverUsdOz": 66.376999,
-    "platinumUsdOz": 1806,
-    "usdMyr": 4.0811
-  },
-  {
     "t": "2026-09-19T11:56:50.478Z",
     "goldUsdOz": 4379,
     "silverUsdOz": 66.376999,
@@ -2098,5 +2091,12 @@
     "silverUsdOz": 41.6665,
     "platinumUsdOz": 1349.75,
     "usdMyr": 4.1758
+  },
+  {
+    "t": "2026-12-24T03:58:31.014Z",
+    "goldUsdOz": 3634.949951,
+    "silverUsdOz": 42.172001,
+    "platinumUsdOz": 1367.5,
+    "usdMyr": 4.17
   }
 ]
