@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:37:32.599Z",
+  "updatedAt": "2026-12-26T16:37:47.082Z",
   "metals": {
     "goldApi": {
       "source": "gold-api.com",
@@ -8,7 +8,7 @@
       "gold": 3636.98999,
       "silver": 42.622002,
       "platinum": 1384.650024,
-      "updatedAt": "2026-12-26T10:37:13Z"
+      "updatedAt": "2026-12-26T16:37:14Z"
     },
     "goldPriceOrg": null
   },
@@ -829,13 +829,13 @@
     "rates": [
       {
         "code": "USD",
-        "buy": 140.5,
-        "sell": 141.5
+        "buy": 141,
+        "sell": 142
       },
       {
         "code": "EUR",
         "buy": 149,
-        "sell": 30
+        "sell": 80
       },
       {
         "code": "TRY",
@@ -845,15 +845,15 @@
       {
         "code": "SAR",
         "buy": 37,
-        "sell": 8
+        "sell": 21
       },
       {
         "code": "AED",
-        "buy": 37.87,
-        "sell": 38.53
+        "buy": 38.01,
+        "sell": 38.66
       }
     ],
-    "updatedAt": "2026-12-26T10:37:32.599Z"
+    "updatedAt": "2026-12-26T16:37:46.094Z"
   },
   "spTodayGold": {
     "source": "SP-Today (gold)",
@@ -861,10 +861,10 @@
     "items": [
       {
         "label": "21K",
-        "price": 14750
+        "price": 14400
       }
     ],
-    "updatedAt": "2026-12-22T19:12:50.739Z"
+    "updatedAt": "2026-12-26T16:37:47.082Z"
   },
   "astonAndSons": {
     "source": "Aston & Sons",
@@ -1039,7 +1039,7 @@
         "url": "https://www.astonandsons.com.my/product/niue-maneki-neko-1-oz-silver-proof-coin-gold-plated-coloured-proof/"
       }
     ],
-    "updatedAt": "2026-12-26T10:37:18.923Z"
+    "updatedAt": "2026-12-26T16:37:43.003Z"
   },
   "featuredProducts": {
     "source": "Aston & Sons (featured)",
@@ -1298,7 +1298,7 @@
         "metal": "gold"
       }
     ],
-    "updatedAt": "2026-12-26T10:37:19.974Z"
+    "updatedAt": "2026-12-26T16:37:44.763Z"
   },
   "derived": {
     "usdMyrMid": 4.1585,
@@ -1345,8 +1345,7 @@
     },
     {
       "name": "SP-Today Gold",
-      "ok": false,
-      "error": "no local gold prices parsed - page structure may have changed"
+      "ok": true
     },
     {
       "name": "Aston & Sons",
