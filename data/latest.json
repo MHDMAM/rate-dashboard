@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-28T03:46:34.813Z",
+  "updatedAt": "2026-12-28T12:31:18.718Z",
   "metals": {
     "goldApi": {
       "source": "gold-api.com",
       "sourceUrl": "https://gold-api.com/",
       "unit": "USD/oz",
-      "gold": 3591.669922,
-      "silver": 41.757999,
+      "gold": 3592.949951,
+      "silver": 41.691502,
       "platinum": 1384.650024,
-      "updatedAt": "2026-12-28T03:46:17Z"
+      "updatedAt": "2026-12-28T12:30:51Z"
     },
     "goldPriceOrg": null
   },
@@ -1282,7 +1282,7 @@
   },
   "derived": {
     "usdMyrMid": 4.1592,
-    "goldMyrPerGram": 480.29,
+    "goldMyrPerGram": 480.46,
     "silverMyrPerGram": 5.58,
     "platinumMyrPerGram": 185.16
   },
@@ -1322,19 +1322,22 @@
     {
       "name": "SP-Today",
       "ok": false,
-      "error": "no rates parsed - page structure may have changed"
+      "error": "https://r.jina.ai/https://sp-today.com/en -> HTTP 401"
     },
     {
       "name": "SP-Today Gold",
-      "ok": true
+      "ok": false,
+      "error": "https://r.jina.ai/https://sp-today.com/en/gold -> HTTP 401"
     },
     {
       "name": "Aston & Sons",
-      "ok": true
+      "ok": false,
+      "error": "fetch failed"
     },
     {
       "name": "Aston & Sons (featured)",
-      "ok": true
+      "ok": false,
+      "error": "no featured products parsed"
     }
   ]
 }
