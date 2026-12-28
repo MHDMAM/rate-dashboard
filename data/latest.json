@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-28T12:31:18.718Z",
+  "updatedAt": "2026-12-28T22:52:53.370Z",
   "metals": {
     "goldApi": {
       "source": "gold-api.com",
       "sourceUrl": "https://gold-api.com/",
       "unit": "USD/oz",
-      "gold": 3592.949951,
-      "silver": 41.691502,
+      "gold": 3594.419922,
+      "silver": 41.914501,
       "platinum": 1384.650024,
-      "updatedAt": "2026-12-28T12:30:51Z"
+      "updatedAt": "2026-12-28T22:52:22Z"
     },
     "goldPriceOrg": null
   },
@@ -192,37 +192,37 @@
       "sourceUrl": "https://www.frankfurter.app/",
       "base": "EUR",
       "rates": {
-        "AUD": 1.6412,
-        "BRL": 6.0418,
-        "CAD": 1.5362,
-        "CHF": 0.9249,
-        "CNY": 7.1433,
-        "CZK": 24.493,
-        "DKK": 7.4748,
-        "GBP": 0.83718,
-        "HKD": 8.3825,
-        "HUF": 365.58,
-        "IDR": 19709.66,
-        "ILS": 3.5323,
-        "INR": 99.3505,
-        "ISK": 135.8,
-        "JPY": 173.21,
-        "KRW": 1427.52,
-        "MXN": 21.322,
-        "MYR": 4.4481,
-        "NOK": 10.664,
-        "NZD": 1.9855,
-        "PHP": 68.56,
-        "PLN": 4.4243,
-        "RON": 5.3489,
-        "SEK": 11.238,
-        "SGD": 1.3894,
-        "THB": 36.267,
-        "TRY": 55.1905,
-        "USD": 1.0695,
-        "ZAR": 18.9841
+        "AUD": 1.6424,
+        "BRL": 6.0621,
+        "CAD": 1.5321,
+        "CHF": 0.9237,
+        "CNY": 7.1355,
+        "CZK": 24.518,
+        "DKK": 7.4747,
+        "GBP": 0.83538,
+        "HKD": 8.3699,
+        "HUF": 365.85,
+        "IDR": 19696.93,
+        "ILS": 3.55,
+        "INR": 99.8255,
+        "ISK": 135.6,
+        "JPY": 173.58,
+        "KRW": 1430.08,
+        "MXN": 21.3089,
+        "MYR": 4.4496,
+        "NOK": 10.6288,
+        "NZD": 1.9853,
+        "PHP": 68.815,
+        "PLN": 4.443,
+        "RON": 5.3487,
+        "SEK": 11.2335,
+        "SGD": 1.3892,
+        "THB": 36.345,
+        "TRY": 55.1446,
+        "USD": 1.0677,
+        "ZAR": 19.0743
       },
-      "updatedAt": "2026-12-24"
+      "updatedAt": "2026-12-28"
     }
   },
   "myCashRates": {
@@ -828,12 +828,32 @@
     "sourceUrl": "https://sp-today.com/en",
     "rates": [
       {
+        "code": "USD",
+        "buy": 141.5,
+        "sell": 142.5
+      },
+      {
+        "code": "EUR",
+        "buy": 150,
+        "sell": 30
+      },
+      {
         "code": "TRY",
-        "buy": 12,
-        "sell": 26
+        "buy": 51,
+        "sell": 6088
+      },
+      {
+        "code": "SAR",
+        "buy": 37,
+        "sell": 34
+      },
+      {
+        "code": "AED",
+        "buy": 38.14,
+        "sell": 38.8
       }
     ],
-    "updatedAt": "2026-12-27T16:59:29.553Z"
+    "updatedAt": "2026-12-28T22:52:52.431Z"
   },
   "spTodayGold": {
     "source": "SP-Today (gold)",
@@ -1019,7 +1039,7 @@
         "url": "https://www.astonandsons.com.my/product/niue-maneki-neko-1-oz-silver-proof-coin-gold-plated-coloured-proof/"
       }
     ],
-    "updatedAt": "2026-12-28T03:46:28.144Z"
+    "updatedAt": "2026-12-28T22:52:49.316Z"
   },
   "featuredProducts": {
     "source": "Aston & Sons (featured)",
@@ -1278,12 +1298,12 @@
         "metal": "gold"
       }
     ],
-    "updatedAt": "2026-12-28T03:46:30.545Z"
+    "updatedAt": "2026-12-28T22:52:51.042Z"
   },
   "derived": {
     "usdMyrMid": 4.1592,
-    "goldMyrPerGram": 480.46,
-    "silverMyrPerGram": 5.58,
+    "goldMyrPerGram": 480.65,
+    "silverMyrPerGram": 5.6,
     "platinumMyrPerGram": 185.16
   },
   "sourceStatus": [
@@ -1321,23 +1341,20 @@
     },
     {
       "name": "SP-Today",
-      "ok": false,
-      "error": "https://r.jina.ai/https://sp-today.com/en -> HTTP 401"
+      "ok": true
     },
     {
       "name": "SP-Today Gold",
       "ok": false,
-      "error": "https://r.jina.ai/https://sp-today.com/en/gold -> HTTP 401"
+      "error": "no local gold prices parsed - page structure may have changed"
     },
     {
       "name": "Aston & Sons",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true
     },
     {
       "name": "Aston & Sons (featured)",
-      "ok": false,
-      "error": "no featured products parsed"
+      "ok": true
     }
   ]
 }
