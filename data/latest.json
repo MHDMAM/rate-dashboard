@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-31T04:10:54.545Z",
+  "updatedAt": "2026-12-31T12:13:46.473Z",
   "metals": {
     "goldApi": {
       "source": "gold-api.com",
       "sourceUrl": "https://gold-api.com/",
       "unit": "USD/oz",
-      "gold": 3575.22998,
-      "silver": 42.0425,
-      "platinum": 1431.949951,
-      "updatedAt": "2026-12-31T04:10:26Z"
+      "gold": 3553.360107,
+      "silver": 41.949501,
+      "platinum": 1442.969971,
+      "updatedAt": "2026-12-31T12:13:27Z"
     },
     "goldPriceOrg": null
   },
@@ -829,13 +829,13 @@
     "rates": [
       {
         "code": "USD",
-        "buy": 142,
-        "sell": 143
+        "buy": 141.75,
+        "sell": 142.5
       },
       {
         "code": "EUR",
         "buy": 150,
-        "sell": 90
+        "sell": 60
       },
       {
         "code": "TRY",
@@ -845,15 +845,15 @@
       {
         "code": "SAR",
         "buy": 37,
-        "sell": 47
+        "sell": 41
       },
       {
         "code": "AED",
-        "buy": 38.28,
-        "sell": 38.94
+        "buy": 38.21,
+        "sell": 38.8
       }
     ],
-    "updatedAt": "2026-12-30T03:59:52.437Z"
+    "updatedAt": "2026-12-31T12:13:46.473Z"
   },
   "spTodayGold": {
     "source": "SP-Today (gold)",
@@ -1039,7 +1039,7 @@
         "url": "https://www.astonandsons.com.my/product/niue-maneki-neko-1-oz-silver-proof-coin-gold-plated-coloured-proof/"
       }
     ],
-    "updatedAt": "2026-12-31T04:10:50.493Z"
+    "updatedAt": "2026-12-31T12:13:42.615Z"
   },
   "featuredProducts": {
     "source": "Aston & Sons (featured)",
@@ -1298,13 +1298,13 @@
         "metal": "gold"
       }
     ],
-    "updatedAt": "2026-12-31T04:10:51.480Z"
+    "updatedAt": "2026-12-31T12:13:43.161Z"
   },
   "derived": {
     "usdMyrMid": 4.167,
-    "goldMyrPerGram": 478.98,
-    "silverMyrPerGram": 5.63,
-    "platinumMyrPerGram": 191.84
+    "goldMyrPerGram": 476.05,
+    "silverMyrPerGram": 5.62,
+    "platinumMyrPerGram": 193.32
   },
   "sourceStatus": [
     {
@@ -1341,8 +1341,7 @@
     },
     {
       "name": "SP-Today",
-      "ok": false,
-      "error": "no rates parsed - page structure may have changed"
+      "ok": true
     },
     {
       "name": "SP-Today Gold",
