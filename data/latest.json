@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T03:56:52.971Z",
+  "updatedAt": "2027-01-02T11:00:32.567Z",
   "metals": {
     "goldApi": {
       "source": "gold-api.com",
@@ -8,7 +8,7 @@
       "gold": 3577.629883,
       "silver": 42.261501,
       "platinum": 1454.530029,
-      "updatedAt": "2027-01-02T03:56:30Z"
+      "updatedAt": "2027-01-02T11:00:01Z"
     },
     "goldPriceOrg": null
   },
@@ -1039,7 +1039,7 @@
         "url": "https://www.astonandsons.com.my/product/niue-maneki-neko-1-oz-silver-proof-coin-gold-plated-coloured-proof/"
       }
     ],
-    "updatedAt": "2027-01-02T03:56:49.872Z"
+    "updatedAt": "2027-01-02T11:00:29.073Z"
   },
   "featuredProducts": {
     "source": "Aston & Sons (featured)",
@@ -1298,7 +1298,7 @@
         "metal": "gold"
       }
     ],
-    "updatedAt": "2027-01-02T03:56:49.490Z"
+    "updatedAt": "2027-01-02T11:00:32.120Z"
   },
   "derived": {
     "usdMyrMid": 4.1794,
@@ -1346,7 +1346,8 @@
     },
     {
       "name": "SP-Today Gold",
-      "ok": true
+      "ok": false,
+      "error": "no local gold prices parsed - page structure may have changed"
     },
     {
       "name": "Aston & Sons",
